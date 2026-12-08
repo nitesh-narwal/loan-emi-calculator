@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.log
+
+# editor and local tooling
+.idea/
+*.iml
+.vscode/
+.claude/
+CLAUDE.md
+graphify-out/
