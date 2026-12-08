@@ -6,6 +6,3 @@ dist/
 .idea/
 *.iml
 .vscode/
-.claude/
-CLAUDE.md
-graphify-out/
